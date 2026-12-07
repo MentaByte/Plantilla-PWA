@@ -139,7 +139,7 @@ Guarda tu HTML personalizado (la parte del `<div id="app">`)
 ```html
 <script>
   // Funciones de auth inline (de la plantilla v1.3)
-  const SUPABASE_URL = "https://zgatennqbagmyfbpiakr.supabase.co";
+  const SUPABASE_URL = "https://calculadora-auth.nabilft.workers.dev";
   const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...";
 
   function getDeviceId() {

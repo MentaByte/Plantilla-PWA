@@ -4,7 +4,7 @@
    =============================================== */
 
 // ⚠️ PERSONALIZA ESTO: Nombre único para tu app
-const CACHE_NAME = 'mi-app-v1.0';
+const CACHE_NAME = 'mi-app-v1.1';
 
 const BASE = self.location.pathname.replace(/sw\.js$/, '');
 
